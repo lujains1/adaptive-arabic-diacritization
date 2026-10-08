@@ -1,0 +1,27 @@
+Baseline Reproduction Summary
+
+Model: Qwen/Qwen3-8B
+Dataset: ArabicMMLU
+Test questions: 14,455
+GPU: NVIDIA A100-SXM4-80GB
+
+Undiacritized
+Paper: 62.5%
+Reproduction: 62.435144%
+Difference: -0.064856 percentage points
+Runtime: 916 seconds
+
+Wild / Natural
+Paper: 62.4%
+Reproduction: 62.400553%
+Difference: +0.000553 percentage points
+Runtime: 907 seconds
+
+Fully Diacritized
+Paper: 56.6%
+Reproduction: 56.499481%
+Difference: -0.100519 percentage points
+Runtime: 989 seconds
+
+Conclusion:
+The Qwen3-8B ArabicMMLU baseline was successfully reproduced across all three diacritization conditions with very small deviations from the reported paper results.

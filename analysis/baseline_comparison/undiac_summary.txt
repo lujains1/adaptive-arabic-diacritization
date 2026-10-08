@@ -1,0 +1,9 @@
+Condition: Undiacritized
+Model: Qwen/Qwen3-8B
+Dataset: ArabicMMLU
+Test questions: 14455
+Overall accuracy: 0.624351435489
+Overall accuracy (%): 62.435144%
+Paper accuracy: 62.5%
+Difference: -0.064856 percentage points
+Runtime: 916 seconds

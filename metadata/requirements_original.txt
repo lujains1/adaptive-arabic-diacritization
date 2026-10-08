@@ -1,0 +1,10 @@
+camel-tools @ git+https://github.com/CAMeL-Lab/ct_wilddiac@master
+rapidfuzz
+pyarrow
+fastparquet
+tiktoken
+protobuf
+sentencepiece
+torch>=2.6.0
+lm-eval==0.4.9.1
+transformers==4.57.6

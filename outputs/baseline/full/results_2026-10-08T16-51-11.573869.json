@@ -1,0 +1,2254 @@
+{
+  "results": {
+    "arabicmmlu_full": {
+      "acc,none": 0.5649948114839156,
+      "acc_stderr,none": 0.0040045503902167105,
+      "alias": "arabicmmlu_full"
+    },
+    "arabicmmlu_full_humanities": {
+      "acc,none": 0.5603638368246968,
+      "acc_stderr,none": 0.005564595595924697,
+      "alias": "Humanities"
+    },
+    "arabicmmlu_full_history_high_school": {
+      "alias": " - History (High School)",
+      "acc,none": 0.35657894736842105,
+      "acc_stderr,none": 0.017386196941454008
+    },
+    "arabicmmlu_full_history_middle_school": {
+      "alias": " - History (Middle School)",
+      "acc,none": 0.5812807881773399,
+      "acc_stderr,none": 0.03471192860518469
+    },
+    "arabicmmlu_full_history_primary_school": {
+      "alias": " - History (Primary School)",
+      "acc,none": 0.5784313725490197,
+      "acc_stderr,none": 0.049135952012745045
+    },
+    "arabicmmlu_full_islamic_studies": {
+      "alias": "Islamic Studies",
+      "acc,none": 0.41001564945226915,
+      "acc_stderr,none": 0.019471980377911778
+    },
+    "arabicmmlu_full_islamic_studies_high_school": {
+      "alias": "Islamic Studies (High School)",
+      "acc,none": 0.6526946107784432,
+      "acc_stderr,none": 0.026090875825065293
+    },
+    "arabicmmlu_full_islamic_studies_middle_school": {
+      "alias": "Islamic Studies (Middle School)",
+      "acc,none": 0.6680672268907563,
+      "acc_stderr,none": 0.03058869701378364
+    },
+    "arabicmmlu_full_islamic_studies_primary_school": {
+      "alias": "Islamic Studies (Primary School)",
+      "acc,none": 0.7227227227227228,
+      "acc_stderr,none": 0.014170256918816413
+    },
+    "arabicmmlu_full_law_professional": {
+      "alias": "Law (Professional)",
+      "acc,none": 0.6496815286624203,
+      "acc_stderr,none": 0.026965570284310462
+    },
+    "arabicmmlu_full_philosophy_high_school": {
+      "alias": "Philosophy (High School)",
+      "acc,none": 0.5128205128205128,
+      "acc_stderr,none": 0.08108404256842
+    },
+    "arabicmmlu_full_language": {
+      "acc,none": 0.5607533414337789,
+      "acc_stderr,none": 0.008362003053097611,
+      "alias": "Language"
+    },
+    "arabicmmlu_full_arabic_language_general": {
+      "alias": " - Arabic Language (General)",
+      "acc,none": 0.6764705882352942,
+      "acc_stderr,none": 0.018926082916083383
+    },
+    "arabicmmlu_full_arabic_language_grammar": {
+      "alias": " - Arabic Language (Grammar)",
+      "acc,none": 0.5150684931506849,
+      "acc_stderr,none": 0.026195217063749273
+    },
+    "arabicmmlu_full_arabic_language_high_school": {
+      "alias": " - Arabic Language (High School)",
+      "acc,none": 0.3564102564102564,
+      "acc_stderr,none": 0.024283140529467298
+    },
+    "arabicmmlu_full_arabic_language_middle_school": {
+      "alias": " - Arabic Language (Middle School)",
+      "acc,none": 0.5925925925925926,
+      "acc_stderr,none": 0.09636202008710973
+    },
+    "arabicmmlu_full_arabic_language_primary_school": {
+      "alias": " - Arabic Language (Primary School)",
+      "acc,none": 0.6587301587301587,
+      "acc_stderr,none": 0.029927184986781822
+    },
+    "arabicmmlu_full_other": {
+      "acc,none": 0.5933977455716586,
+      "acc_stderr,none": 0.006902892491606233,
+      "alias": "Other"
+    },
+    "arabicmmlu_full_driving_test": {
+      "alias": " - Driving Test",
+      "acc,none": 0.652353426919901,
+      "acc_stderr,none": 0.01369045131752374
+    },
+    "arabicmmlu_full_general_knowledge": {
+      "alias": " - General Knowledge",
+      "acc,none": 0.4988425925925926,
+      "acc_stderr,none": 0.017020152338945167
+    },
+    "arabicmmlu_full_general_knowledge_middle_school": {
+      "alias": " - General Knowledge (Middle School)",
+      "acc,none": 0.6337209302325582,
+      "acc_stderr,none": 0.03684317268101587
+    },
+    "arabicmmlu_full_general_knowledge_primary_school": {
+      "alias": " - General Knowledge (Primary School)",
+      "acc,none": 0.5864197530864198,
+      "acc_stderr,none": 0.0388124672833886
+    },
+    "arabicmmlu_full_management_university": {
+      "alias": " - Management (University)",
+      "acc,none": 0.6533333333333333,
+      "acc_stderr,none": 0.05532323798062314
+    },
+    "arabicmmlu_full_social_science": {
+      "acc,none": 0.5513698630136986,
+      "acc_stderr,none": 0.005831573622835506,
+      "alias": "Social Science"
+    },
+    "arabicmmlu_full_accounting_university": {
+      "alias": " - Accounting (University)",
+      "acc,none": 0.4594594594594595,
+      "acc_stderr,none": 0.05832789513012364
+    },
+    "arabicmmlu_full_civics_high_school": {
+      "alias": " - Civics (High School)",
+      "acc,none": 0.367816091954023,
+      "acc_stderr,none": 0.05199814559011102
+    },
+    "arabicmmlu_full_civics_middle_school": {
+      "alias": " - Civics (Middle School)",
+      "acc,none": 0.4576271186440678,
+      "acc_stderr,none": 0.03249906963811369
+    },
+    "arabicmmlu_full_economics_high_school": {
+      "alias": " - Economics (High School)",
+      "acc,none": 0.5916666666666667,
+      "acc_stderr,none": 0.025941718598624087
+    },
+    "arabicmmlu_full_economics_middle_school": {
+      "alias": " - Economics (Middle School)",
+      "acc,none": 0.7241379310344828,
+      "acc_stderr,none": 0.04819560289115228
+    },
+    "arabicmmlu_full_economics_university": {
+      "alias": " - Economics (University)",
+      "acc,none": 0.5182481751824818,
+      "acc_stderr,none": 0.042846082608231466
+    },
+    "arabicmmlu_full_geography_high_school": {
+      "alias": " - Geography (High School)",
+      "acc,none": 0.4701348747591522,
+      "acc_stderr,none": 0.015499030183812131
+    },
+    "arabicmmlu_full_geography_middle_school": {
+      "alias": " - Geography (Middle School)",
+      "acc,none": 0.6139705882352942,
+      "acc_stderr,none": 0.029573269134411124
+    },
+    "arabicmmlu_full_geography_primary_school": {
+      "alias": " - Geography (Primary School)",
+      "acc,none": 0.5263157894736842,
+      "acc_stderr,none": 0.06672270432067239
+    },
+    "arabicmmlu_full_political_science_university": {
+      "alias": " - Political Science (University)",
+      "acc,none": 0.5714285714285714,
+      "acc_stderr,none": 0.03423098844989451
+    },
+    "arabicmmlu_full_social_science_middle_school": {
+      "alias": "Social Science (Middle School)",
+      "acc,none": 0.46473029045643155,
+      "acc_stderr,none": 0.032194464300864416
+    },
+    "arabicmmlu_full_social_science_primary_school": {
+      "alias": "Social Science (Primary School)",
+      "acc,none": 0.700709219858156,
+      "acc_stderr,none": 0.017259541541956972
+    },
+    "arabicmmlu_full_stem": {
+      "acc,none": 0.5652990917632321,
+      "acc_stderr,none": 0.005998295505963124,
+      "alias": "STEM"
+    },
+    "arabicmmlu_full_biology_high_school": {
+      "alias": " - Biology (High School)",
+      "acc,none": 0.44996451383960256,
+      "acc_stderr,none": 0.013258157065811958
+    },
+    "arabicmmlu_full_computer_science_high_school": {
+      "alias": " - Computer Science (High School)",
+      "acc,none": 0.5862068965517241,
+      "acc_stderr,none": 0.030544316542142763
+    },
+    "arabicmmlu_full_computer_science_middle_school": {
+      "alias": " - Computer Science (Middle School)",
+      "acc,none": 0.7407407407407407,
+      "acc_stderr,none": 0.08594360757264022
+    },
+    "arabicmmlu_full_computer_science_primary_school": {
+      "alias": " - Computer Science (Primary School)",
+      "acc,none": 0.6736842105263158,
+      "acc_stderr,none": 0.03410486435334489
+    },
+    "arabicmmlu_full_computer_science_university": {
+      "alias": " - Computer Science (University)",
+      "acc,none": 0.546875,
+      "acc_stderr,none": 0.06271663843120986
+    },
+    "arabicmmlu_full_math_primary_school": {
+      "alias": " - Math (Primary School)",
+      "acc,none": 0.706601466992665,
+      "acc_stderr,none": 0.022541673489713736
+    },
+    "arabicmmlu_full_natural_science_middle_school": {
+      "alias": " - Natural Science (Middle School)",
+      "acc,none": 0.6859504132231405,
+      "acc_stderr,none": 0.029897643076046507
+    },
+    "arabicmmlu_full_natural_science_primary_school": {
+      "alias": " - Natural Science (Primary School)",
+      "acc,none": 0.7857142857142857,
+      "acc_stderr,none": 0.022418498953757512
+    },
+    "arabicmmlu_full_physics_high_school": {
+      "alias": " - Physics (High School)",
+      "acc,none": 0.4549019607843137,
+      "acc_stderr,none": 0.031244915608991362
+    }
+  },
+  "groups": {
+    "arabicmmlu_full": {
+      "acc,none": 0.5649948114839156,
+      "acc_stderr,none": 0.0040045503902167105,
+      "alias": "arabicmmlu_full"
+    },
+    "arabicmmlu_full_humanities": {
+      "acc,none": 0.5603638368246968,
+      "acc_stderr,none": 0.005564595595924697,
+      "alias": "Humanities"
+    },
+    "arabicmmlu_full_language": {
+      "acc,none": 0.5607533414337789,
+      "acc_stderr,none": 0.008362003053097611,
+      "alias": "Language"
+    },
+    "arabicmmlu_full_other": {
+      "acc,none": 0.5933977455716586,
+      "acc_stderr,none": 0.006902892491606233,
+      "alias": "Other"
+    },
+    "arabicmmlu_full_social_science": {
+      "acc,none": 0.5513698630136986,
+      "acc_stderr,none": 0.005831573622835506,
+      "alias": "Social Science"
+    },
+    "arabicmmlu_full_stem": {
+      "acc,none": 0.5652990917632321,
+      "acc_stderr,none": 0.005998295505963124,
+      "alias": "STEM"
+    }
+  },
+  "group_subtasks": {
+    "arabicmmlu_full_social_science_primary_school": [],
+    "arabicmmlu_full_social_science_middle_school": [],
+    "arabicmmlu_full_political_science_university": [],
+    "arabicmmlu_full_physics_high_school": [],
+    "arabicmmlu_full_philosophy_high_school": [],
+    "arabicmmlu_full_natural_science_primary_school": [],
+    "arabicmmlu_full_natural_science_middle_school": [],
+    "arabicmmlu_full_math_primary_school": [],
+    "arabicmmlu_full_management_university": [],
+    "arabicmmlu_full_law_professional": [],
+    "arabicmmlu_full_islamic_studies_primary_school": [],
+    "arabicmmlu_full_islamic_studies_middle_school": [],
+    "arabicmmlu_full_islamic_studies_high_school": [],
+    "arabicmmlu_full_islamic_studies": [],
+    "arabicmmlu_full_history_primary_school": [],
+    "arabicmmlu_full_history_middle_school": [],
+    "arabicmmlu_full_history_high_school": [],
+    "arabicmmlu_full_geography_primary_school": [],
+    "arabicmmlu_full_geography_middle_school": [],
+    "arabicmmlu_full_geography_high_school": [],
+    "arabicmmlu_full_general_knowledge_primary_school": [],
+    "arabicmmlu_full_general_knowledge_middle_school": [],
+    "arabicmmlu_full_general_knowledge": [],
+    "arabicmmlu_full_economics_university": [],
+    "arabicmmlu_full_economics_middle_school": [],
+    "arabicmmlu_full_economics_high_school": [],
+    "arabicmmlu_full_driving_test": [],
+    "arabicmmlu_full_computer_science_university": [],
+    "arabicmmlu_full_computer_science_primary_school": [],
+    "arabicmmlu_full_computer_science_middle_school": [],
+    "arabicmmlu_full_computer_science_high_school": [],
+    "arabicmmlu_full_civics_middle_school": [],
+    "arabicmmlu_full_civics_high_school": [],
+    "arabicmmlu_full_biology_high_school": [],
+    "arabicmmlu_full_arabic_language_primary_school": [],
+    "arabicmmlu_full_arabic_language_middle_school": [],
+    "arabicmmlu_full_arabic_language_high_school": [],
+    "arabicmmlu_full_arabic_language_grammar": [],
+    "arabicmmlu_full_arabic_language_general": [],
+    "arabicmmlu_full_accounting_university": [],
+    "arabicmmlu_full_language": [
+      "arabicmmlu_full_arabic_language_general",
+      "arabicmmlu_full_arabic_language_grammar",
+      "arabicmmlu_full_arabic_language_high_school",
+      "arabicmmlu_full_arabic_language_middle_school",
+      "arabicmmlu_full_arabic_language_primary_school"
+    ],
+    "arabicmmlu_full_stem": [
+      "arabicmmlu_full_biology_high_school",
+      "arabicmmlu_full_computer_science_high_school",
+      "arabicmmlu_full_computer_science_middle_school",
+      "arabicmmlu_full_computer_science_primary_school",
+      "arabicmmlu_full_computer_science_university",
+      "arabicmmlu_full_math_primary_school",
+      "arabicmmlu_full_natural_science_middle_school",
+      "arabicmmlu_full_natural_science_primary_school",
+      "arabicmmlu_full_physics_high_school"
+    ],
+    "arabicmmlu_full_humanities": [
+      "arabicmmlu_full_history_high_school",
+      "arabicmmlu_full_history_middle_school",
+      "arabicmmlu_full_history_primary_school",
+      "arabicmmlu_full_islamic_studies",
+      "arabicmmlu_full_islamic_studies_high_school",
+      "arabicmmlu_full_islamic_studies_middle_school",
+      "arabicmmlu_full_islamic_studies_primary_school",
+      "arabicmmlu_full_law_professional",
+      "arabicmmlu_full_philosophy_high_school"
+    ],
+    "arabicmmlu_full_social_science": [
+      "arabicmmlu_full_accounting_university",
+      "arabicmmlu_full_civics_high_school",
+      "arabicmmlu_full_civics_middle_school",
+      "arabicmmlu_full_economics_high_school",
+      "arabicmmlu_full_economics_middle_school",
+      "arabicmmlu_full_economics_university",
+      "arabicmmlu_full_geography_high_school",
+      "arabicmmlu_full_geography_middle_school",
+      "arabicmmlu_full_geography_primary_school",
+      "arabicmmlu_full_political_science_university",
+      "arabicmmlu_full_social_science_middle_school",
+      "arabicmmlu_full_social_science_primary_school"
+    ],
+    "arabicmmlu_full_other": [
+      "arabicmmlu_full_driving_test",
+      "arabicmmlu_full_general_knowledge",
+      "arabicmmlu_full_general_knowledge_middle_school",
+      "arabicmmlu_full_general_knowledge_primary_school",
+      "arabicmmlu_full_management_university"
+    ],
+    "arabicmmlu_full": [
+      "arabicmmlu_full_other",
+      "arabicmmlu_full_social_science",
+      "arabicmmlu_full_humanities",
+      "arabicmmlu_full_stem",
+      "arabicmmlu_full_language"
+    ]
+  },
+  "configs": {
+    "arabicmmlu_full_accounting_university": {
+      "task": "arabicmmlu_full_accounting_university",
+      "task_alias": "Accounting (University)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Accounting (University)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_arabic_language_general": {
+      "task": "arabicmmlu_full_arabic_language_general",
+      "task_alias": "Arabic Language (General)",
+      "tag": "arabicmmlu_full_language_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Arabic Language (General)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_arabic_language_grammar": {
+      "task": "arabicmmlu_full_arabic_language_grammar",
+      "task_alias": "Arabic Language (Grammar)",
+      "tag": "arabicmmlu_full_language_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Arabic Language (Grammar)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_arabic_language_high_school": {
+      "task": "arabicmmlu_full_arabic_language_high_school",
+      "task_alias": "Arabic Language (High School)",
+      "tag": "arabicmmlu_full_language_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Arabic Language (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_arabic_language_middle_school": {
+      "task": "arabicmmlu_full_arabic_language_middle_school",
+      "task_alias": "Arabic Language (Middle School)",
+      "tag": "arabicmmlu_full_language_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Arabic Language (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_arabic_language_primary_school": {
+      "task": "arabicmmlu_full_arabic_language_primary_school",
+      "task_alias": "Arabic Language (Primary School)",
+      "tag": "arabicmmlu_full_language_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Arabic Language (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_biology_high_school": {
+      "task": "arabicmmlu_full_biology_high_school",
+      "task_alias": "Biology (High School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Biology (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_civics_high_school": {
+      "task": "arabicmmlu_full_civics_high_school",
+      "task_alias": "Civics (High School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Civics (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_civics_middle_school": {
+      "task": "arabicmmlu_full_civics_middle_school",
+      "task_alias": "Civics (Middle School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Civics (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_computer_science_high_school": {
+      "task": "arabicmmlu_full_computer_science_high_school",
+      "task_alias": "Computer Science (High School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Computer Science (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_computer_science_middle_school": {
+      "task": "arabicmmlu_full_computer_science_middle_school",
+      "task_alias": "Computer Science (Middle School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Computer Science (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_computer_science_primary_school": {
+      "task": "arabicmmlu_full_computer_science_primary_school",
+      "task_alias": "Computer Science (Primary School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Computer Science (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_computer_science_university": {
+      "task": "arabicmmlu_full_computer_science_university",
+      "task_alias": "Computer Science (University)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Computer Science (University)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_driving_test": {
+      "task": "arabicmmlu_full_driving_test",
+      "task_alias": "Driving Test",
+      "tag": "arabicmmlu_full_other_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Driving Test",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_economics_high_school": {
+      "task": "arabicmmlu_full_economics_high_school",
+      "task_alias": "Economics (High School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Economics (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_economics_middle_school": {
+      "task": "arabicmmlu_full_economics_middle_school",
+      "task_alias": "Economics (Middle School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Economics (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_economics_university": {
+      "task": "arabicmmlu_full_economics_university",
+      "task_alias": "Economics (University)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Economics (University)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_general_knowledge": {
+      "task": "arabicmmlu_full_general_knowledge",
+      "task_alias": "General Knowledge",
+      "tag": "arabicmmlu_full_other_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "General Knowledge",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_general_knowledge_middle_school": {
+      "task": "arabicmmlu_full_general_knowledge_middle_school",
+      "task_alias": "General Knowledge (Middle School)",
+      "tag": "arabicmmlu_full_other_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "General Knowledge (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_general_knowledge_primary_school": {
+      "task": "arabicmmlu_full_general_knowledge_primary_school",
+      "task_alias": "General Knowledge (Primary School)",
+      "tag": "arabicmmlu_full_other_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "General Knowledge (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_geography_high_school": {
+      "task": "arabicmmlu_full_geography_high_school",
+      "task_alias": "Geography (High School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Geography (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_geography_middle_school": {
+      "task": "arabicmmlu_full_geography_middle_school",
+      "task_alias": "Geography (Middle School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Geography (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_geography_primary_school": {
+      "task": "arabicmmlu_full_geography_primary_school",
+      "task_alias": "Geography (Primary School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Geography (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_history_high_school": {
+      "task": "arabicmmlu_full_history_high_school",
+      "task_alias": "History (High School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "History (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_history_middle_school": {
+      "task": "arabicmmlu_full_history_middle_school",
+      "task_alias": "History (Middle School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "History (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_history_primary_school": {
+      "task": "arabicmmlu_full_history_primary_school",
+      "task_alias": "History (Primary School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "History (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_islamic_studies": {
+      "task": "arabicmmlu_full_islamic_studies",
+      "task_alias": "Islamic Studies",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Islamic Studies",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_islamic_studies_high_school": {
+      "task": "arabicmmlu_full_islamic_studies_high_school",
+      "task_alias": "Islamic Studies (High School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Islamic Studies (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_islamic_studies_middle_school": {
+      "task": "arabicmmlu_full_islamic_studies_middle_school",
+      "task_alias": "Islamic Studies (Middle School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Islamic Studies (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_islamic_studies_primary_school": {
+      "task": "arabicmmlu_full_islamic_studies_primary_school",
+      "task_alias": "Islamic Studies (Primary School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Islamic Studies (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_law_professional": {
+      "task": "arabicmmlu_full_law_professional",
+      "task_alias": "Law (Professional)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Law (Professional)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_management_university": {
+      "task": "arabicmmlu_full_management_university",
+      "task_alias": "Management (University)",
+      "tag": "arabicmmlu_full_other_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Management (University)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_math_primary_school": {
+      "task": "arabicmmlu_full_math_primary_school",
+      "task_alias": "Math (Primary School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Math (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_natural_science_middle_school": {
+      "task": "arabicmmlu_full_natural_science_middle_school",
+      "task_alias": "Natural Science (Middle School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Natural Science (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_natural_science_primary_school": {
+      "task": "arabicmmlu_full_natural_science_primary_school",
+      "task_alias": "Natural Science (Primary School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Natural Science (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_philosophy_high_school": {
+      "task": "arabicmmlu_full_philosophy_high_school",
+      "task_alias": "Philosophy (High School)",
+      "tag": "arabicmmlu_full_humanities_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Philosophy (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_physics_high_school": {
+      "task": "arabicmmlu_full_physics_high_school",
+      "task_alias": "Physics (High School)",
+      "tag": "arabicmmlu_full_stem_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Physics (High School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_political_science_university": {
+      "task": "arabicmmlu_full_political_science_university",
+      "task_alias": "Political Science (University)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Political Science (University)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_social_science_middle_school": {
+      "task": "arabicmmlu_full_social_science_middle_school",
+      "task_alias": "Social Science (Middle School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Social Science (Middle School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    },
+    "arabicmmlu_full_social_science_primary_school": {
+      "task": "arabicmmlu_full_social_science_primary_school",
+      "task_alias": "Social Science (Primary School)",
+      "tag": "arabicmmlu_full_social_science_tasks",
+      "dataset_path": "go-inoue/ArabicMMLU_full",
+      "dataset_name": "Social Science (Primary School)",
+      "test_split": "test",
+      "fewshot_split": "dev",
+      "doc_to_text": "def doc_to_text(doc):\n    \"\"\"\n    Refactoring `prepare_data_en` to fit with the lm harness framework.\n    https://github.com/mbzuai-nlp/ArabicMMLU/blob/main/util_prompt.py\n    \"\"\"\n\n    level = \"\" if not doc[\"Level\"] else \" for \" + level_en[doc[\"Level\"]]\n    country = \"\" if not doc[\"Country\"] else \" in \" + doc[\"Country\"]\n    main_meta_data = f\"{doc['Subject']} question{level}{country}\"\n\n    question = (\n        doc[\"Question\"]\n        if not doc[\"Context\"]\n        else f\"{doc['Context']}\\n\\n{doc['Question']}\"\n    )\n\n    options = []\n    for i, opt in enumerate(\n        [\"Option 1\", \"Option 2\", \"Option 3\", \"Option 4\", \"Option 5\"]\n    ):\n        if not doc[opt]:\n            break\n        options.append(f\"{alpa[i]} {doc[opt]}\")\n\n    doc_text = PROMPT.format(main_meta_data, question, \"\\n\".join(options))\n\n    return doc_text\n",
+      "doc_to_target": "Answer Key",
+      "unsafe_code": false,
+      "doc_to_choice": "def doc_to_choice(doc):\n    return [alpa[i][0] for i in range(5) if doc[f\"Option {i + 1}\"]]\n",
+      "description": "",
+      "target_delimiter": " ",
+      "fewshot_delimiter": "\n\n",
+      "fewshot_config": {
+        "sampler": "first_n"
+      },
+      "num_fewshot": 0,
+      "metric_list": [
+        {
+          "metric": "acc",
+          "aggregation": "mean",
+          "higher_is_better": true
+        }
+      ],
+      "output_type": "multiple_choice",
+      "repeats": 1,
+      "should_decontaminate": false,
+      "metadata": {
+        "version": 1.0,
+        "pretrained": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+        "trust_remote_code": true
+      }
+    }
+  },
+  "versions": {
+    "arabicmmlu_full": 1,
+    "arabicmmlu_full_accounting_university": 1.0,
+    "arabicmmlu_full_arabic_language_general": 1.0,
+    "arabicmmlu_full_arabic_language_grammar": 1.0,
+    "arabicmmlu_full_arabic_language_high_school": 1.0,
+    "arabicmmlu_full_arabic_language_middle_school": 1.0,
+    "arabicmmlu_full_arabic_language_primary_school": 1.0,
+    "arabicmmlu_full_biology_high_school": 1.0,
+    "arabicmmlu_full_civics_high_school": 1.0,
+    "arabicmmlu_full_civics_middle_school": 1.0,
+    "arabicmmlu_full_computer_science_high_school": 1.0,
+    "arabicmmlu_full_computer_science_middle_school": 1.0,
+    "arabicmmlu_full_computer_science_primary_school": 1.0,
+    "arabicmmlu_full_computer_science_university": 1.0,
+    "arabicmmlu_full_driving_test": 1.0,
+    "arabicmmlu_full_economics_high_school": 1.0,
+    "arabicmmlu_full_economics_middle_school": 1.0,
+    "arabicmmlu_full_economics_university": 1.0,
+    "arabicmmlu_full_general_knowledge": 1.0,
+    "arabicmmlu_full_general_knowledge_middle_school": 1.0,
+    "arabicmmlu_full_general_knowledge_primary_school": 1.0,
+    "arabicmmlu_full_geography_high_school": 1.0,
+    "arabicmmlu_full_geography_middle_school": 1.0,
+    "arabicmmlu_full_geography_primary_school": 1.0,
+    "arabicmmlu_full_history_high_school": 1.0,
+    "arabicmmlu_full_history_middle_school": 1.0,
+    "arabicmmlu_full_history_primary_school": 1.0,
+    "arabicmmlu_full_humanities": 1,
+    "arabicmmlu_full_islamic_studies": 1.0,
+    "arabicmmlu_full_islamic_studies_high_school": 1.0,
+    "arabicmmlu_full_islamic_studies_middle_school": 1.0,
+    "arabicmmlu_full_islamic_studies_primary_school": 1.0,
+    "arabicmmlu_full_language": 1,
+    "arabicmmlu_full_law_professional": 1.0,
+    "arabicmmlu_full_management_university": 1.0,
+    "arabicmmlu_full_math_primary_school": 1.0,
+    "arabicmmlu_full_natural_science_middle_school": 1.0,
+    "arabicmmlu_full_natural_science_primary_school": 1.0,
+    "arabicmmlu_full_other": 1,
+    "arabicmmlu_full_philosophy_high_school": 1.0,
+    "arabicmmlu_full_physics_high_school": 1.0,
+    "arabicmmlu_full_political_science_university": 1.0,
+    "arabicmmlu_full_social_science": 1,
+    "arabicmmlu_full_social_science_middle_school": 1.0,
+    "arabicmmlu_full_social_science_primary_school": 1.0,
+    "arabicmmlu_full_stem": 1
+  },
+  "n-shot": {
+    "arabicmmlu_full_accounting_university": 0,
+    "arabicmmlu_full_arabic_language_general": 0,
+    "arabicmmlu_full_arabic_language_grammar": 0,
+    "arabicmmlu_full_arabic_language_high_school": 0,
+    "arabicmmlu_full_arabic_language_middle_school": 0,
+    "arabicmmlu_full_arabic_language_primary_school": 0,
+    "arabicmmlu_full_biology_high_school": 0,
+    "arabicmmlu_full_civics_high_school": 0,
+    "arabicmmlu_full_civics_middle_school": 0,
+    "arabicmmlu_full_computer_science_high_school": 0,
+    "arabicmmlu_full_computer_science_middle_school": 0,
+    "arabicmmlu_full_computer_science_primary_school": 0,
+    "arabicmmlu_full_computer_science_university": 0,
+    "arabicmmlu_full_driving_test": 0,
+    "arabicmmlu_full_economics_high_school": 0,
+    "arabicmmlu_full_economics_middle_school": 0,
+    "arabicmmlu_full_economics_university": 0,
+    "arabicmmlu_full_general_knowledge": 0,
+    "arabicmmlu_full_general_knowledge_middle_school": 0,
+    "arabicmmlu_full_general_knowledge_primary_school": 0,
+    "arabicmmlu_full_geography_high_school": 0,
+    "arabicmmlu_full_geography_middle_school": 0,
+    "arabicmmlu_full_geography_primary_school": 0,
+    "arabicmmlu_full_history_high_school": 0,
+    "arabicmmlu_full_history_middle_school": 0,
+    "arabicmmlu_full_history_primary_school": 0,
+    "arabicmmlu_full_islamic_studies": 0,
+    "arabicmmlu_full_islamic_studies_high_school": 0,
+    "arabicmmlu_full_islamic_studies_middle_school": 0,
+    "arabicmmlu_full_islamic_studies_primary_school": 0,
+    "arabicmmlu_full_law_professional": 0,
+    "arabicmmlu_full_management_university": 0,
+    "arabicmmlu_full_math_primary_school": 0,
+    "arabicmmlu_full_natural_science_middle_school": 0,
+    "arabicmmlu_full_natural_science_primary_school": 0,
+    "arabicmmlu_full_philosophy_high_school": 0,
+    "arabicmmlu_full_physics_high_school": 0,
+    "arabicmmlu_full_political_science_university": 0,
+    "arabicmmlu_full_social_science_middle_school": 0,
+    "arabicmmlu_full_social_science_primary_school": 0
+  },
+  "higher_is_better": {
+    "arabicmmlu_full": {
+      "acc": true
+    },
+    "arabicmmlu_full_accounting_university": {
+      "acc": true
+    },
+    "arabicmmlu_full_arabic_language_general": {
+      "acc": true
+    },
+    "arabicmmlu_full_arabic_language_grammar": {
+      "acc": true
+    },
+    "arabicmmlu_full_arabic_language_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_arabic_language_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_arabic_language_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_biology_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_civics_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_civics_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_computer_science_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_computer_science_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_computer_science_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_computer_science_university": {
+      "acc": true
+    },
+    "arabicmmlu_full_driving_test": {
+      "acc": true
+    },
+    "arabicmmlu_full_economics_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_economics_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_economics_university": {
+      "acc": true
+    },
+    "arabicmmlu_full_general_knowledge": {
+      "acc": true
+    },
+    "arabicmmlu_full_general_knowledge_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_general_knowledge_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_geography_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_geography_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_geography_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_history_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_history_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_history_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_humanities": {
+      "acc": true
+    },
+    "arabicmmlu_full_islamic_studies": {
+      "acc": true
+    },
+    "arabicmmlu_full_islamic_studies_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_islamic_studies_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_islamic_studies_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_language": {
+      "acc": true
+    },
+    "arabicmmlu_full_law_professional": {
+      "acc": true
+    },
+    "arabicmmlu_full_management_university": {
+      "acc": true
+    },
+    "arabicmmlu_full_math_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_natural_science_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_natural_science_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_other": {
+      "acc": true
+    },
+    "arabicmmlu_full_philosophy_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_physics_high_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_political_science_university": {
+      "acc": true
+    },
+    "arabicmmlu_full_social_science": {
+      "acc": true
+    },
+    "arabicmmlu_full_social_science_middle_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_social_science_primary_school": {
+      "acc": true
+    },
+    "arabicmmlu_full_stem": {
+      "acc": true
+    }
+  },
+  "n-samples": {
+    "arabicmmlu_full_driving_test": {
+      "original": 1211,
+      "effective": 1211
+    },
+    "arabicmmlu_full_general_knowledge": {
+      "original": 864,
+      "effective": 864
+    },
+    "arabicmmlu_full_general_knowledge_middle_school": {
+      "original": 172,
+      "effective": 172
+    },
+    "arabicmmlu_full_general_knowledge_primary_school": {
+      "original": 162,
+      "effective": 162
+    },
+    "arabicmmlu_full_management_university": {
+      "original": 75,
+      "effective": 75
+    },
+    "arabicmmlu_full_accounting_university": {
+      "original": 74,
+      "effective": 74
+    },
+    "arabicmmlu_full_civics_high_school": {
+      "original": 87,
+      "effective": 87
+    },
+    "arabicmmlu_full_civics_middle_school": {
+      "original": 236,
+      "effective": 236
+    },
+    "arabicmmlu_full_economics_high_school": {
+      "original": 360,
+      "effective": 360
+    },
+    "arabicmmlu_full_economics_middle_school": {
+      "original": 87,
+      "effective": 87
+    },
+    "arabicmmlu_full_economics_university": {
+      "original": 137,
+      "effective": 137
+    },
+    "arabicmmlu_full_geography_high_school": {
+      "original": 1038,
+      "effective": 1038
+    },
+    "arabicmmlu_full_geography_middle_school": {
+      "original": 272,
+      "effective": 272
+    },
+    "arabicmmlu_full_geography_primary_school": {
+      "original": 57,
+      "effective": 57
+    },
+    "arabicmmlu_full_political_science_university": {
+      "original": 210,
+      "effective": 210
+    },
+    "arabicmmlu_full_social_science_middle_school": {
+      "original": 241,
+      "effective": 241
+    },
+    "arabicmmlu_full_social_science_primary_school": {
+      "original": 705,
+      "effective": 705
+    },
+    "arabicmmlu_full_history_high_school": {
+      "original": 760,
+      "effective": 760
+    },
+    "arabicmmlu_full_history_middle_school": {
+      "original": 203,
+      "effective": 203
+    },
+    "arabicmmlu_full_history_primary_school": {
+      "original": 102,
+      "effective": 102
+    },
+    "arabicmmlu_full_islamic_studies": {
+      "original": 639,
+      "effective": 639
+    },
+    "arabicmmlu_full_islamic_studies_high_school": {
+      "original": 334,
+      "effective": 334
+    },
+    "arabicmmlu_full_islamic_studies_middle_school": {
+      "original": 238,
+      "effective": 238
+    },
+    "arabicmmlu_full_islamic_studies_primary_school": {
+      "original": 999,
+      "effective": 999
+    },
+    "arabicmmlu_full_law_professional": {
+      "original": 314,
+      "effective": 314
+    },
+    "arabicmmlu_full_philosophy_high_school": {
+      "original": 39,
+      "effective": 39
+    },
+    "arabicmmlu_full_biology_high_school": {
+      "original": 1409,
+      "effective": 1409
+    },
+    "arabicmmlu_full_computer_science_high_school": {
+      "original": 261,
+      "effective": 261
+    },
+    "arabicmmlu_full_computer_science_middle_school": {
+      "original": 27,
+      "effective": 27
+    },
+    "arabicmmlu_full_computer_science_primary_school": {
+      "original": 190,
+      "effective": 190
+    },
+    "arabicmmlu_full_computer_science_university": {
+      "original": 64,
+      "effective": 64
+    },
+    "arabicmmlu_full_math_primary_school": {
+      "original": 409,
+      "effective": 409
+    },
+    "arabicmmlu_full_natural_science_middle_school": {
+      "original": 242,
+      "effective": 242
+    },
+    "arabicmmlu_full_natural_science_primary_school": {
+      "original": 336,
+      "effective": 336
+    },
+    "arabicmmlu_full_physics_high_school": {
+      "original": 255,
+      "effective": 255
+    },
+    "arabicmmlu_full_arabic_language_general": {
+      "original": 612,
+      "effective": 612
+    },
+    "arabicmmlu_full_arabic_language_grammar": {
+      "original": 365,
+      "effective": 365
+    },
+    "arabicmmlu_full_arabic_language_high_school": {
+      "original": 390,
+      "effective": 390
+    },
+    "arabicmmlu_full_arabic_language_middle_school": {
+      "original": 27,
+      "effective": 27
+    },
+    "arabicmmlu_full_arabic_language_primary_school": {
+      "original": 252,
+      "effective": 252
+    }
+  },
+  "config": {
+    "model": "hf",
+    "model_args": "pretrained=/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218,trust_remote_code=True",
+    "model_num_parameters": 8190735360,
+    "model_dtype": "torch.bfloat16",
+    "model_revision": "main",
+    "model_sha": "",
+    "batch_size": "1",
+    "batch_sizes": [],
+    "device": "cuda:0",
+    "use_cache": null,
+    "limit": null,
+    "bootstrap_iters": 100000,
+    "gen_kwargs": {
+      "temperature": 0.0,
+      "do_sample": false
+    },
+    "random_seed": 0,
+    "numpy_seed": 1234,
+    "torch_seed": 1234,
+    "fewshot_seed": 1234
+  },
+  "git_hash": "4d16ef8",
+  "date": 1791477301.094303,
+  "pretty_env_info": "PyTorch version: 2.14.1+cu130\nIs debug build: False\nCUDA used to build PyTorch: 13.0\nROCM used to build PyTorch: N/A\n\nOS: Ubuntu 24.04.3 LTS (x86_64)\nGCC version: (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0\nClang version: Could not collect\nCMake version: version 3.28.3\nLibc version: glibc-2.39\n\nPython version: 3.10.22 (main, Oct  3 2026, 01:32:06) [Clang 22.1.3 ] (64-bit runtime)\nPython platform: Linux-6.8.0-134-generic-x86_64-with-glibc2.39\nIs CUDA available: True\nCUDA runtime version: 12.8.93\nCUDA_MODULE_LOADING set to: \nGPU models and configuration: GPU 0: NVIDIA A100-SXM4-80GB\nNvidia driver version: 580.159.04\ncuDNN version: Probably one of the following:\n/usr/lib/x86_64-linux-gnu/libcudnn.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_adv.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_cnn.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_precompiled.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_engines_runtime_compiled.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_graph.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_heuristic.so.9.8.0\n/usr/lib/x86_64-linux-gnu/libcudnn_ops.so.9.8.0\nIs XPU available: False\nHIP runtime version: N/A\nMIOpen runtime version: N/A\nIs XNNPACK available: False\nCaching allocator config: N/A\n\nCPU:\nArchitecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           43 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  128\nOn-line CPU(s) list:                     0-127\nVendor ID:                               AuthenticAMD\nModel name:                              AMD EPYC 7742 64-Core Processor\nCPU family:                              23\nModel:                                   49\nThread(s) per core:                      1\nCore(s) per socket:                      64\nSocket(s):                               2\nStepping:                                0\nFrequency boost:                         enabled\nCPU(s) scaling MHz:                      98%\nCPU max MHz:                             2250.0000\nCPU min MHz:                             1500.0000\nBogoMIPS:                                4491.64\nFlags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl nonstop_tsc cpuid extd_apicid aperfmperf rapl pni pclmulqdq monitor ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand lahf_lm cmp_legacy svm extapic cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw ibs skinit wdt tce topoext perfctr_core perfctr_nb bpext perfctr_llc mwaitx cpb cat_l3 cdp_l3 hw_pstate ssbd mba ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 cqm rdt_a rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves cqm_llc cqm_occup_llc cqm_mbm_total cqm_mbm_local clzero irperf xsaveerptr rdpru wbnoinvd arat npt lbrv svm_lock nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avic v_vmsave_vmload vgif v_spec_ctrl umip rdpid overflow_recov succor smca sev sev_es ibpb_exit_to_user\nVirtualization:                          AMD-V\nL1d cache:                               4 MiB (128 instances)\nL1i cache:                               4 MiB (128 instances)\nL2 cache:                                64 MiB (128 instances)\nL3 cache:                                512 MiB (32 instances)\nNUMA node(s):                            8\nNUMA node0 CPU(s):                       0-15\nNUMA node1 CPU(s):                       16-31\nNUMA node2 CPU(s):                       32-47\nNUMA node3 CPU(s):                       48-63\nNUMA node4 CPU(s):                       64-79\nNUMA node5 CPU(s):                       80-95\nNUMA node6 CPU(s):                       96-111\nNUMA node7 CPU(s):                       112-127\nVulnerability Gather data sampling:      Not affected\nVulnerability Indirect target selection: Not affected\nVulnerability Itlb multihit:             Not affected\nVulnerability L1tf:                      Not affected\nVulnerability Mds:                       Not affected\nVulnerability Meltdown:                  Not affected\nVulnerability Mmio stale data:           Not affected\nVulnerability Reg file data sampling:    Not affected\nVulnerability Retbleed:                  Mitigation; untrained return thunk; SMT disabled\nVulnerability Spec rstack overflow:      Mitigation; SMT disabled\nVulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl\nVulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:                Mitigation; Retpolines; IBPB conditional; STIBP disabled; RSB filling; PBRSB-eIBRS Not affected; BHI Not affected\nVulnerability Srbds:                     Not affected\nVulnerability Tsa:                       Not affected\nVulnerability Tsx async abort:           Not affected\nVulnerability Vmscape:                   Mitigation; IBPB before exit to userspace\n\nVersions of relevant libraries:\n[pip3] Could not collect\n[conda] Could not collect",
+  "transformers_version": "4.57.6",
+  "lm_eval_version": "0.4.9.1",
+  "upper_git_hash": null,
+  "tokenizer_pad_token": [
+    "<|endoftext|>",
+    "151643"
+  ],
+  "tokenizer_eos_token": [
+    "<|im_end|>",
+    "151645"
+  ],
+  "tokenizer_bos_token": [
+    null,
+    "None"
+  ],
+  "eot_token_id": 151645,
+  "max_length": 40960,
+  "task_hashes": {
+    "arabicmmlu_full_driving_test": "6f984e495ef76ba87381bc68bc42f1bc21a637055307afc7aff54ecc7a2646d8",
+    "arabicmmlu_full_general_knowledge": "39cab5777eaca4ab76f43a4e7bf45827cd92bd1cc9aa54f444e0dd03c4f52b5a",
+    "arabicmmlu_full_general_knowledge_middle_school": "d30af0fe510a67ad68e271994da3c12e42fdb6a2678682fb9fe5076c94af03fd",
+    "arabicmmlu_full_general_knowledge_primary_school": "fe5d8fd576040629797d6866695df5bb127c368d0ef4afe9c95f0e280133acb6",
+    "arabicmmlu_full_management_university": "2a6a8caf0c005ea90b7283da995e5068168e21fd0d42b8afdfc0d5f268ab43ad",
+    "arabicmmlu_full_accounting_university": "9673767f96e2dea1f2ef0bcc13ddc4c2c38f8007c7b41afb9366f513e2aee0c4",
+    "arabicmmlu_full_civics_high_school": "3dea4f0ecb96710996e58d0cc10dd80f9d3e51c6568a04eb60977e46c2c9ee0b",
+    "arabicmmlu_full_civics_middle_school": "d5c23297ff633fb94e198943766ce4b08f120791c19791475fdd58d927976409",
+    "arabicmmlu_full_economics_high_school": "0ff7a380ea499cd8599a664a984d8cb06e160e619e2c45d9903e6713986046d8",
+    "arabicmmlu_full_economics_middle_school": "e4a6e1f276f51612f13a13cd90326595198a558d92dca82287a07b8e626ac5b1",
+    "arabicmmlu_full_economics_university": "83daae49dedc7a6512b45ae751a2ed8c82792d6caa8117ed4035df89a2a73fd6",
+    "arabicmmlu_full_geography_high_school": "5382eae798cd69b0226b712061afb789bf84a6df43f090637e163a69f1004037",
+    "arabicmmlu_full_geography_middle_school": "f8d74f8a852a4b88a94160de5e7c30c239cdf26ee15e0b9b4bfbdacd7583fc35",
+    "arabicmmlu_full_geography_primary_school": "e57d35605ef0a9577044e273dc0b20c609ee320124a49119ca3f0662b8d9a7b6",
+    "arabicmmlu_full_political_science_university": "14e318aa0b5429ff2fc9672ac8a160906221a4c0453bd44fbf385dd1d4bbc2c1",
+    "arabicmmlu_full_social_science_middle_school": "a86e60bd8068521fbaa515aaeb4cc5a75f95ce33ae647f161b6a5bf1ecdd921d",
+    "arabicmmlu_full_social_science_primary_school": "4ed1767a8ee48a2a98d27253bfd6a0a410caee7020cd08541e0ea3d482f6e17a",
+    "arabicmmlu_full_history_high_school": "882812226569382ef3b164958d9a8ff0d676c8bda6d9b3cb970210447f246471",
+    "arabicmmlu_full_history_middle_school": "0e6cbb4c92aeba5be96f3aeeb0bca89af6a690993e42b958052653cd8da45fc8",
+    "arabicmmlu_full_history_primary_school": "3987773d2a93c6266f24fa8469e5da2d18ab2430bef583032c57517dda8afcda",
+    "arabicmmlu_full_islamic_studies": "adae3a96fdfd1859ee378ca7c746980e5022cd694474e3228628271e6ea624ec",
+    "arabicmmlu_full_islamic_studies_high_school": "3915a068be9a77efeec42b7e0fe2a87c8c977e382f45c7a98749c1406c439856",
+    "arabicmmlu_full_islamic_studies_middle_school": "8bf17923235a76fed20ca626d3e8685bf3772d7b85ac37fa97edde3dbf19d467",
+    "arabicmmlu_full_islamic_studies_primary_school": "3154a75997d71adaa0e3f6884e81b371611ddf3b93cdea6e877b0732f03e1b4e",
+    "arabicmmlu_full_law_professional": "54e4975d4380d9f46276ee1d2dfc1acdf44c254f0a9d0fab1e9e279cf21a8e13",
+    "arabicmmlu_full_philosophy_high_school": "01ddacea3cc58b9ecbbaa3ae739cd95e5389b87852cf77eb60319afa295eb9e4",
+    "arabicmmlu_full_biology_high_school": "6766e47967f4f26a0b87c2777c78892f4956944ec78822da2bc2f03a7b527651",
+    "arabicmmlu_full_computer_science_high_school": "acbf0d6f095248340c46b964ca904269b986d20517a806935da9169266c5e42d",
+    "arabicmmlu_full_computer_science_middle_school": "887252020c7b09594eb7d485562875a73613087c4fe3a141a81f03917f1ffae5",
+    "arabicmmlu_full_computer_science_primary_school": "2b5fc4366b3b44d80714a69d4c025fa871af449482f8e1f4ee604e2e120b38b1",
+    "arabicmmlu_full_computer_science_university": "4e4d0fafe6a65641d4c4ef9305572dbc95d5d5252627e1aa8331a164f93bf42a",
+    "arabicmmlu_full_math_primary_school": "88d21bf5c8dea90631560d919f85c3fc65b41ed893d7eaa8aca98e47a2c5440b",
+    "arabicmmlu_full_natural_science_middle_school": "37203ddcbc42e2069db44f179483f86f2305150c8a6011c1e381669ee72c7451",
+    "arabicmmlu_full_natural_science_primary_school": "272c8567910a0b72e2d24985eeca8253e5ce1ad88a7e27fecaf96b9781456041",
+    "arabicmmlu_full_physics_high_school": "313161fbc27a8248e651943264a1cb8da2609b726a9c3b10ff991a2895600357",
+    "arabicmmlu_full_arabic_language_general": "cda92503f1d852c0fdbf489f123a840d74aa6321b6f03ebbe6d313e27522d40f",
+    "arabicmmlu_full_arabic_language_grammar": "af86594f894fe3ace28c4c4170a9bb16981c6787f467e19f86a2febc50475db0",
+    "arabicmmlu_full_arabic_language_high_school": "1bc8bd1e5ad109e87b8086a6982e4d6d55797492ab4a655e9af69d8ef7248dd1",
+    "arabicmmlu_full_arabic_language_middle_school": "110cc1289004bb410ecddfb3713848f600962c1ffd38e8280e344af4a2ea51f0",
+    "arabicmmlu_full_arabic_language_primary_school": "e1e8a3f930f634a7a3d696cbbfd5b2662f9c58a8a20e1f7a5ca7481bcdfff4bf"
+  },
+  "model_source": "hf",
+  "model_name": "/workspace/adaptive-diacritization/hf_cache/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+  "model_name_sanitized": "__workspace__adaptive-diacritization__hf_cache__hub__models--Qwen--Qwen3-8B__snapshots__b968826d9c46dd6066d109eabc6255188de91218",
+  "system_instruction": null,
+  "system_instruction_sha": null,
+  "fewshot_as_multiturn": false,
+  "chat_template": null,
+  "chat_template_sha": null,
+  "start_time": 4932120.086820922,
+  "end_time": 4933093.878491364,
+  "total_evaluation_time_seconds": "973.7916704425588"
+}

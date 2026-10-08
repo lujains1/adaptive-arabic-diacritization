@@ -1,0 +1,34 @@
+# Hugging Face / model cache
+hf_cache/
+
+# Python environments
+env/
+.venv/
+venv/
+
+# Model weights
+*.safetensors
+*.bin
+
+# Large per-sample evaluation outputs
+outputs/**/samples_*.jsonl
+
+# Archives
+exports/
+*.tar.gz
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Terminal history
+notes/terminal_logs/
+*bash_history*
+
+# Windows / macOS
+Thumbs.db
+.DS_Store
