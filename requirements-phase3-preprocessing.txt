@@ -1,0 +1,6 @@
+camel-tools==1.6.0
+datasets
+regex
+pandas
+numpy
+tqdm

@@ -1,0 +1,6 @@
+﻿Case Type,Incorrect Diacritization,Knowledge Limitation,Contextually Irrelevant Ambiguity
+Recovered,4,0,6
+Harmed,5,0,6
+Unchanged_Wrong,1,4,5
+Unchanged_Correct,3,0,6
+Missed_Beneficial,1,0,5

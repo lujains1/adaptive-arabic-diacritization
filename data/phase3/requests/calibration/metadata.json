@@ -1,0 +1,16 @@
+{
+  "source_csv_sha256": "cb1846fb8fc30860cd6e825b555bd61ca1070a80031569e24e1cac91afafb670",
+  "request_count": 650,
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "harness_version": "0.4.9.1",
+  "transformers_version": "4.57.6",
+  "prompt_reconstruction": "650 original baselines verified exact before selective substitution",
+  "labels_used_as_gold": false,
+  "original_choices_patterns": {
+    "A,B,C,D": 480,
+    "A,B": 76,
+    "A,B,C": 68,
+    "A,B,C,D,E": 26
+  },
+  "example_request_hash": "4efdc307ce2431bf8fe7e2f11c77298bede9bf223899836c32d42a78558aa66f"
+}

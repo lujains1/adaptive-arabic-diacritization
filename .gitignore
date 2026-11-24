@@ -32,3 +32,14 @@ notes/terminal_logs/
 # Windows / macOS
 Thumbs.db
 .DS_Store
+# Local replay outputs, caches, credentials
+work/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/hf_cache/
+**/qwen3_fresh/
+# Include the original Phase 3 score records for CPU replay
+!outputs/phase3/**/samples_*.jsonl

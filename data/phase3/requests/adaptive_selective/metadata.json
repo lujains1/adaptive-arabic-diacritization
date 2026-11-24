@@ -1,0 +1,19 @@
+{
+  "phase": "final_evaluation",
+  "selected_tau": 0.08,
+  "final_set_size": 12287,
+  "request_count": 622,
+  "trigger_rate": 0.05062260926182144,
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "harness_version": "0.4.9.1",
+  "transformers_version": "4.57.6",
+  "model_dtype": "bfloat16",
+  "prompt_template_original_baseline_verification": 14455,
+  "prompt_calibration_replication_verification": 650,
+  "selected_modified_prompts": 622,
+  "source_final_pass1_file_sha256": "6454ae5a794dbd3e88b4d49aa435f55ca34832c9549bb0427a4b88b837ec7939",
+  "source_selective_file_sha256": "f3d7086505c91db96c532eb5fccc68e5b208efe347af670031af9db867668734",
+  "final_request_file_sha256": "9fbb4868dd1267e17735d7ef7ee38c22c8e0c2574a8ab49274096e781caff265",
+  "uses_gold_as_model_input": false,
+  "note": "Harness accuracy metric uses a dummy target; calculate scientific accuracy after merging outputs with frozen routing and true answer keys only in offline evaluation."
+}

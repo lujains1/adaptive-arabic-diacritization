@@ -1,0 +1,21 @@
+{
+  "project": "When to Diacritize? Adaptive Two-Pass Inference for LLMs on Arabic MCQA",
+  "source_archive_name": "baseline_reproduction_complete_backup.tar.gz",
+  "baseline_sample_files": 40,
+  "pass1_questions": 14455,
+  "pass1_correct": 9025,
+  "pass1_accuracy": 0.62435143548945,
+  "candidate_count": 103851,
+  "copied_words": 102792,
+  "eligible_questions": 13950,
+  "calibration_questions": 2168,
+  "final_questions": 12287,
+  "orthographic_copies": 2137,
+  "known_limitation": "Some 2137 orthographic copies can alter lexical meaning; do not attribute all effects purely to diacritics.",
+  "split_source": "Frozen Evaluation_Split column (seed 42, 15% calibration)",
+  "prompt_note": "LM Harness 1 item ID 6249 has A,B,C,E; option labels extracted from arguments instead of presumed A..D.",
+  "threshold_is_frozen": true,
+  "full_test_baseline_was_explored_previously": true,
+  "selective_input": "Frozen selective dataset reconstructed from saved preprocessing artifacts and verified against inference input hashes; original standalone preprocessing export is not included.",
+  "threshold": 0.08
+}

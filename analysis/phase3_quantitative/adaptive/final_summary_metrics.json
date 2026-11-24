@@ -1,0 +1,18 @@
+{
+  "Final_Questions": 12287,
+  "Threshold_tau": 0.08,
+  "Triggered": 622,
+  "Trigger_Rate_%": 5.062260926182144,
+  "Baseline_Correct": 7643,
+  "Baseline_Accuracy_%": 62.20395540001628,
+  "Adaptive_Correct": 7651,
+  "Adaptive_Accuracy_%": 62.26906486530479,
+  "Accuracy_Gain_pp": 0.06510946528851491,
+  "Recovered": 113,
+  "Harmed": 105,
+  "Net_Correct_Change": 8,
+  "Prediction_Flips_Routed": 325,
+  "Prediction_Flip_Rate_Routed_%": 52.250803858520904,
+  "Pass1_Accuracy_Routed_%": 33.27974276527331,
+  "Pass2_Accuracy_Routed_%": 34.565916398713824
+}

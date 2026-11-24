@@ -1,0 +1,35 @@
+{
+  "final_questions": 12287,
+  "frozen_threshold": 0.08,
+  "adaptive_triggered": 622,
+  "adaptive_trigger_rate_percent": 5.062260926182144,
+  "fixed_selective_new_inferences": 11234,
+  "fixed_reuse_prior_pass2": 622,
+  "fixed_reuse_identical_undiac": 431,
+  "routing_precision": 0.18167202572347266,
+  "routing_recall": 0.18403908794788273,
+  "routing_f1": 0.18284789644012944,
+  "TP": 113,
+  "FP": 509,
+  "FN": 501,
+  "TN": 11164,
+  "total_beneficial_fixed": 614,
+  "fixed_transitions": {
+    "Correct_to_Correct": 6787,
+    "Correct_to_Wrong": 856,
+    "Wrong_to_Correct": 614,
+    "Wrong_to_Wrong": 4030
+  },
+  "adaptive_transitions": {
+    "Correct_to_Correct": 7538,
+    "Correct_to_Wrong": 105,
+    "Wrong_to_Correct": 113,
+    "Wrong_to_Wrong": 4531
+  },
+  "accuracies_percent": {
+    "Undiac": 62.20395540001628,
+    "Full": 56.20574591031171,
+    "Fixed": 60.23439407503866,
+    "Adaptive": 62.26906486530479
+  }
+}

@@ -1,2 +1,13 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve exact experimental evidence across operating systems
+data/phase3/** -text
+metadata/ArabicMMLU_frozen_eval_split.csv -text
+outputs/phase3/** -text
+*.sh text eol=lf
+# Frozen baseline and analysis artifacts are checked by SHA-256.
+outputs/baseline/** -text
+analysis/** -text
+configs/tasks/** -text
+metadata/phase3_pass1_source.json -text

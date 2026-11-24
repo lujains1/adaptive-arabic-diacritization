@@ -1,0 +1,2 @@
+﻿Final_Questions,Threshold_tau,Triggered,Trigger_Rate_%,Baseline_Correct,Baseline_Accuracy_%,Adaptive_Correct,Adaptive_Accuracy_%,Accuracy_Gain_pp,Recovered,Harmed,Net_Correct_Change,Prediction_Flips_Routed,Prediction_Flip_Rate_Routed_%,Pass1_Accuracy_Routed_%,Pass2_Accuracy_Routed_%
+12287,0.08,622,5.062260926182144,7643,62.20395540001628,7651,62.26906486530479,0.06510946528851491,113,105,8,325,52.250803858520904,33.27974276527331,34.565916398713824

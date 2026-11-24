@@ -1,0 +1,18 @@
+{
+  "phase": "fixed_selective_final",
+  "final_count": 12287,
+  "new_inference_count": 11234,
+  "reuse_adaptive_pass2": 622,
+  "reuse_identical_undiac": 431,
+  "model_id": "Qwen/Qwen3-8B",
+  "model_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+  "precision": "bfloat16",
+  "lm_eval_version": "0.4.9.1",
+  "transformers_version": "4.57.6",
+  "model_input": "Only selective prompts; model not given gold labels",
+  "prompt_verified_undiac": 14455,
+  "prompt_verified_adaptive": 622,
+  "selective_sha256": "f3d7086505c91db96c532eb5fccc68e5b208efe347af670031af9db867668734",
+  "requests_sha256": "90665bcc8122ece98b2210f64095946f2b6af2d7babfecf93dcd1d5e981712e8",
+  "note": "Harness accuracy uses a dummy target; scientific accuracy must be calculated offline on all 12,287 fixed-selective predictions."
+}
