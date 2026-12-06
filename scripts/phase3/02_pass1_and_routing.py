@@ -51,6 +51,8 @@ def main():
         correct=int(pred.eq(df.Answer_Key).sum())
         rows.append({'Threshold':tau,'Adaptive_Accuracy_%':100*correct/len(df),'Correct_Answers':correct,'Triggered':int(trigger.sum()),'Trigger_Rate_%':100*trigger.mean()})
     sweep=pd.DataFrame(rows)
+    archived_sweep=read_csv(ROOT/'analysis/phase3_quantitative/calibration/calibration_direct_threshold_sweep.csv')
+    pd.testing.assert_frame_equal(sweep, archived_sweep, check_dtype=False, rtol=1e-12, atol=1e-12)
     best=sweep.sort_values(['Correct_Answers','Threshold'],ascending=[False,True]).iloc[0]
     tau=float(best.Threshold);assert tau==CONFIG['threshold']==.08
     out=WORK/'calibration';save_csv(sweep,out/'calibration_direct_threshold_sweep.csv')

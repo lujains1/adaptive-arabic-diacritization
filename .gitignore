@@ -43,3 +43,6 @@ work/
 **/qwen3_fresh/
 # Include the original Phase 3 score records for CPU replay
 !outputs/phase3/**/samples_*.jsonl
+
+# Include original baseline score records for complete Phase 2 analysis
+!outputs/baseline/**/samples_*.jsonl

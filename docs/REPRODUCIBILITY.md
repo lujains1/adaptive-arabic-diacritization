@@ -17,9 +17,10 @@ python scripts/phase3/04_parse_predictions.py all
 python scripts/phase3/02_pass1_and_routing.py
 python scripts/phase3/05_evaluate.py
 python scripts/phase3/06_qualitative_analysis.py
+python scripts/phase3/07_routing_ablation.py
 ```
 
-`04` runs before `02` in replay because the calibration sweep consumes the already-produced calibration Pass-2 predictions. `02` verifies the archived 650 calibration requests, every original Pass-1 score and final route. The calibration grid covers 0 to 0.50 as specified in `configs/phase3.json`; the 650-query sample is larger than the largest threshold subset. At tau 0.08 there are 102 routed calibration items; accuracy is 63.929889%. Tau 0.162097048331 ties in correct answers but routes 195, so 0.08 wins. Final labels never select tau.
+`04` runs before `02` in replay because the calibration sweep consumes the already-produced calibration Pass-2 predictions. `02` verifies the archived 650 calibration requests, every original Pass-1 score and final route. The calibration grid covers 0 to 0.50 as specified in `configs/phase3.json`; the 650-query sample is larger than the largest threshold subset. At tau 0.08 there are 102 routed calibration items; accuracy is 63.929889%. The final rounded grid omits the earlier non-rounded candidate. In the original sweep that candidate tied in accuracy but routed 195 questions, so the selected threshold was already 0.08. The historical archive is unchanged. Final labels never select tau.
 
 ## B. Optional: regenerate the selective input from upstream datasets
 
@@ -77,14 +78,18 @@ bash scripts/run_baseline.sh wild
 bash scripts/run_baseline.sh full
 ```
 
-The supplied aggregate baseline results were verified directly. The full-test Undiac confidence quartiles were reconstructed from the saved option scores. For full-test instance transitions, supply the missing aligned Wild/Full prediction CSVs (columns `ID`, `Prediction`, `Answer_Key`):
+The original baseline sample logs are now bundled for all three conditions. To reproduce the entire Phase 2 analysis on CPU, run the original notebook `notebooks/phase2/01_baseline_analysis.ipynb` or:
 
 ```bash
-python scripts/phase2/analyze_baseline.py --wild /path/to/wild.csv --full /path/to/full.csv
+python scripts/phase2/analyze_baseline.py
 ```
 
-These optional inputs were not in the supplied archives. The final-only Full CSV is not an acceptable substitute. To regenerate baseline per-question predictions, first rerun the original Harness baseline; raw baseline samples and the historical Phase 2 extraction notebook must be recovered or converted to the stated CSV schema. No unverified reconstructed baseline extraction code is passed off as original.
+The code reads the original 120 sample logs, checks ID alignment and computes accuracy, confidence quartiles, prediction transitions and benefit-by-confidence tables. No new inference is needed. The generated tables are written to `work/phase2/`.
 
 ## E. Qualitative analysis
 
-`06_qualitative_analysis.py` samples six instances per outcome using the original group masks and `random_state=42`. It checks exact IDs, order, predictions, margins, subject, the selective input text, and the existing audited workbook. Undiac text annotations are preserved from the workbook; this CPU path does not independently retrieve the original Undiac corpus. Category counts are recomputed from the actual workbook annotations. AI-assisted linguistic review is not independent human validation. Categories overlap. Use the workbook and the descriptive counts without inferring causality or prevalence across ArabicMMLU.
+`06_qualitative_analysis.py` samples six instances per outcome using the original group masks and `random_state=42`. It checks exact IDs, order, predictions, margins, subject and the selective input text using `analysis/Qualitative_Error_Analysis_30_Cases.csv`. Undiac text is preserved from the original case export; this CPU path does not independently retrieve the original Undiac corpus. Category counts are recomputed from the preserved factor labels in the CSV. Categories overlap. Interpret the counts descriptively, without inferring causality or prevalence across ArabicMMLU.
+
+## F. Routing ablation
+
+`07_routing_ablation.py` uses the evaluated per-question predictions from `work/evaluation/`, with no additional model calls. Same Threshold uses the original threshold without eligibility; Same Budget selects the lowest 622 margins without eligibility. The ablation changes only routing, not selective input construction.

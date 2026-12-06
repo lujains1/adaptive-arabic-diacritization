@@ -1,9 +1,0 @@
-Condition: Wild / Natural
-Model: Qwen/Qwen3-8B
-Dataset: ArabicMMLU
-Test questions: 14455
-Overall accuracy: 0.624005534417
-Overall accuracy (%): 62.400553%
-Paper accuracy: 62.4%
-Difference: +0.000553 percentage points
-Runtime: 907 seconds

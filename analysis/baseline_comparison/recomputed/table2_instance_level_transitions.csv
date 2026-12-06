@@ -1,0 +1,5 @@
+Transition,Undiac → Wild Count,Undiac → Wild Share (%),Undiac → Full Count,Undiac → Full Share (%)
+Correct → Correct,8951,61.92320996195089,6961,48.156347284676585
+Wrong → Wrong,5361,37.08751297129021,4224,29.22172258734002
+Wrong → Correct (Benefit),69,0.4773434797647873,1206,8.343133863714977
+Correct → Wrong (Harm),74,0.5119335869941197,2064,14.27879626426842

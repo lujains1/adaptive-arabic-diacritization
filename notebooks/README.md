@@ -1,12 +1,18 @@
-# Notebooks
+# Full project notebooks
 
-Open from this repository in Jupyter or VS Code. Install the CPU requirements first. For Colab, mount or upload/extract the entire repository and change into its root before running; the notebook finds the root automatically from the current directory. The scripts contain the only implementation of each algorithm.
+Run from the extracted repository in Jupyter or VS Code (or mount/extract the repository in Colab and set the working directory to its root). Install `requirements-phase3-cpu.txt` for CPU analysis. Each notebook contains the actual implementation as Python cells, with headings and comments. They do not merely invoke command-line scripts. The scripts remain available for reproducibility.
 
-1. `phase2/01_baseline_analysis.ipynb`
-2. `phase3/01_selective.ipynb` (optional rebuild disabled by default)
-3. `phase3/02_calibration_and_routing.ipynb`
-4. `phase3/03_inference.ipynb` (archived scores; new GPU inference is a separate optional CLI)
-5. `phase3/04_final_evaluation.ipynb`
-6. `phase3/05_qualitative_analysis.ipynb`
+| Notebook | Purpose | Runtime |
+|---|---|---|
+| `phase2/01_baseline_analysis.ipynb` | Original baseline comparison, confidence quartiles and complete instance analysis | CPU |
+| `phase3/01_selective.ipynb` | Complete morphology detector, alignment, copying and split | CPU + CAMeL Tools + upstream datasets |
+| `phase3/02_calibration_and_routing.ipynb` | Pass-1 confidence, full calibration sweep and final route | CPU |
+| `phase3/03_inference.ipynb` | Complete GPU inference and original score parsing/reuse | CPU by default; GPU optional |
+| `phase3/04_adaptive_evaluation.ipynb` | Adaptive evaluation and instance changes | CPU |
+| `phase3/05_four_way_evaluation.ipynb` | Four-way comparison and routing metrics | CPU |
+| `phase3/06_routing_ablation.ipynb` | Both confidence-only ablations | CPU |
+| `phase3/07_qualitative_analysis.ipynb` | Sample selection, text checks and factor counts | CPU |
 
-The equivalent one-command CPU replay is `python scripts/verify_reproduction.py`.
+For reviewing existing results, the selective inputs and model scores are already supplied. Start with the Phase 2 notebook, then run 03 (leave GPU disabled), 02, 04, 05, 06 and 07. Notebook 01 is the full preprocessing implementation and is needed only for a new rebuild; it validates against the saved inputs. Notebook 03 parses saved scores before notebook 05 consumes them. All generated outputs are saved under `work/`.
+
+The original baseline runner (`scripts/run_baseline.sh`) and the full Python implementations are preserved. The original Phase 2 notebook and all three sets of full-test predictions are included. The original prompt-construction program is not bundled; exact inference requests are included.

@@ -1,9 +1,0 @@
-Condition: Fully Diacritized
-Model: Qwen/Qwen3-8B
-Dataset: ArabicMMLU
-Test questions: 14455
-Overall accuracy: 0.564994811484
-Overall accuracy (%): 56.499481%
-Paper accuracy: 56.6%
-Difference: -0.100519 percentage points
-Runtime: 989 seconds
