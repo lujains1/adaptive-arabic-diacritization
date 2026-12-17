@@ -138,7 +138,7 @@ if not (ids_u == ids_w == ids_f):
         "Question IDs are not perfectly aligned."
     )
 
-print("✓ IDs are perfectly aligned.")
+print("IDs are perfectly aligned.")
 
 published = {
     "Undiac": 62.5,
